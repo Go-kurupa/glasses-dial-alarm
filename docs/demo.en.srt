@@ -1,0 +1,49 @@
+1
+00:00:00,000 --> 00:00:03,000
+One dial. One alarm.
+Time for a screen break?
+
+2
+00:00:03,000 --> 00:00:06,000
+Pick the hour.
+Turn right from 16 to 17.
+
+3
+00:00:06,000 --> 00:00:09,000
+Press for minutes.
+Fine-tune when to take a break.
+
+4
+00:00:09,000 --> 00:00:12,000
+Two little clicks.
+Set the time to 17:02.
+
+5
+00:00:12,000 --> 00:00:15,000
+Set it. Stay open.
+The alarm needs the app running.
+
+6
+00:00:15,000 --> 00:00:18,000
+Change of plans?
+Turn right to see the cancel option.
+
+7
+00:00:18,000 --> 00:00:21,000
+Keep the alarm.
+Turn left to go back.
+
+8
+00:00:21,000 --> 00:00:24,000
+Break time!
+Jump ahead to 17:02.
+
+9
+00:00:24,000 --> 00:00:27,000
+All done. Stretch!
+Press to dismiss the alarm.
+
+10
+00:00:27,000 --> 00:00:30,000
+Your turn. Dial it in.
+Build Dial Alarm for RayNeo iO.

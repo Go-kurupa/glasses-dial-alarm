@@ -1,0 +1,21 @@
+{
+  "name": "glasses-dial-alarm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "test": "node test/dial.test.mjs",
+    "build": "node tools/chime.mjs && rapp build --output build/dial-alarm.rpk",
+    "check": "rapp check && tsc --noEmit",
+    "replay": "node test/replay.mjs",
+    "verify": "npm test && npm run build && npm run check && npm run replay"
+  },
+  "devDependencies": {
+    "@rayneo/rapp-pack": "1.0.0",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT"
+}

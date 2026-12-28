@@ -1,0 +1,13 @@
+{
+  "package": "io.github.gokurupa.dialalarm",
+  "version": "1.0.0+1",
+  "name": "@string/app_name",
+  "lang": "system",
+  "icon": "res/app_icon.svg",
+  "scenes": {
+    "glasses": "always",
+    "phone": "dpad"
+  },
+  "permissions": [],
+  "networkHosts": []
+}

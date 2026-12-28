@@ -1,0 +1,14 @@
+node_modules/
+build/
+.rapp/
+res/chime.wav
+*.rpk
+*.apk
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+.env*
+.npmrc
+.DS_Store
